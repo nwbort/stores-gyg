@@ -21,20 +21,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "01:00"
-          },
-          {
-            "openTime": "08:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -101,6 +87,20 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "01:00"
+          },
+          {
+            "openTime": "08:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -151,16 +151,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "09:30",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -219,6 +209,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "09:30",
+            "endTime": "23:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -266,16 +266,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "23:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -334,6 +324,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "23:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -387,11 +387,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [],
         "date": "2026-12-06"
@@ -445,6 +440,11 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -498,11 +498,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [],
         "date": "2026-12-06"
@@ -556,6 +551,11 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -609,16 +609,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "10:00",
-            "endTime": "17:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -677,6 +667,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "10:00",
+            "endTime": "17:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -720,16 +720,6 @@
       "storeTimeZone": "Australia/Sydney"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
       {
         "dayOfWeek": "Sunday",
         "timePeriods": [
@@ -789,6 +779,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -842,20 +842,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "00:30"
-          },
-          {
-            "openTime": "10:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -918,6 +904,20 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "00:30"
+          },
+          {
+            "openTime": "10:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -962,16 +962,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "23:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -1030,6 +1020,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "23:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -1083,16 +1083,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "22:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -1151,6 +1141,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "22:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -1203,16 +1203,6 @@
       "storeTimeZone": "Australia/Sydney"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
       {
         "dayOfWeek": "Sunday",
         "timePeriods": [
@@ -1272,6 +1262,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -1325,16 +1325,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "22:25"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -1393,6 +1383,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "22:25"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -1446,16 +1446,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "09:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -1514,6 +1504,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "09:00",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -1561,16 +1561,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "10:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -1629,6 +1619,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "10:00",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -1679,16 +1679,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -1747,6 +1737,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -1799,16 +1799,6 @@
       "storeTimeZone": "Australia/Sydney"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "10:00",
-            "endTime": "18:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
       {
         "dayOfWeek": "Sunday",
         "timePeriods": [
@@ -1868,6 +1858,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "10:00",
+            "endTime": "18:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -1915,16 +1915,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "10:00",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -1983,6 +1973,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "10:00",
+            "endTime": "22:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -2030,16 +2030,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "22:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -2098,6 +2088,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "22:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -2151,20 +2151,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "10:30"
-          },
-          {
-            "openTime": "10:31",
-            "endTime": "22:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -2247,6 +2233,20 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "10:30"
+          },
+          {
+            "openTime": "10:31",
+            "endTime": "22:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -2300,16 +2300,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "10:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -2368,6 +2358,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "10:00",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -2415,16 +2415,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "21:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -2483,6 +2473,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "21:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -2536,16 +2536,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -2604,6 +2594,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -2657,16 +2657,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "22:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -2725,6 +2715,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "22:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -2778,20 +2778,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "10:30"
-          },
-          {
-            "openTime": "10:31",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -2874,6 +2860,20 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "10:30"
+          },
+          {
+            "openTime": "10:31",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -2927,20 +2927,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "10:30"
-          },
-          {
-            "openTime": "10:31",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -3023,6 +3009,20 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "10:30"
+          },
+          {
+            "openTime": "10:31",
+            "endTime": "23:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -3076,16 +3076,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "10:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -3144,6 +3134,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "10:00",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -3191,16 +3191,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "10:00",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -3259,6 +3249,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "10:00",
+            "endTime": "22:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -3306,11 +3306,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [],
         "date": "2026-12-06"
@@ -3364,6 +3359,11 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -3411,16 +3411,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "10:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -3479,6 +3469,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "10:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -3526,16 +3526,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -3594,6 +3584,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -3650,16 +3650,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -3718,6 +3708,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "23:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -3768,16 +3768,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -3836,6 +3826,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -3892,16 +3892,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -3960,6 +3950,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -4016,16 +4016,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "10:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -4084,6 +4074,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "10:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -4137,20 +4137,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "10:30"
-          },
-          {
-            "openTime": "10:31",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -4233,6 +4219,20 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "10:30"
+          },
+          {
+            "openTime": "10:31",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -4283,20 +4283,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "10:30"
-          },
-          {
-            "openTime": "10:31",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -4379,6 +4365,20 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "10:30"
+          },
+          {
+            "openTime": "10:31",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -4432,16 +4432,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -4500,6 +4490,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "22:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -4553,20 +4553,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "10:30"
-          },
-          {
-            "openTime": "10:31",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -4649,6 +4635,20 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "10:30"
+          },
+          {
+            "openTime": "10:31",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -4702,20 +4702,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "10:30"
-          },
-          {
-            "openTime": "10:31",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -4798,6 +4784,20 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "10:30"
+          },
+          {
+            "openTime": "10:31",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -4851,16 +4851,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "23:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -4919,6 +4909,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "23:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -4972,16 +4972,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "08:30",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -5040,6 +5030,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "08:30",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -5090,16 +5090,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:30",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -5158,6 +5148,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:30",
+            "endTime": "22:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -5211,16 +5211,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -5279,6 +5269,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -5332,16 +5332,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -5400,6 +5390,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -5453,16 +5453,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "09:00",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -5521,6 +5511,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "09:00",
+            "endTime": "22:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -5571,16 +5571,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -5639,6 +5629,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -5692,16 +5692,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "09:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -5760,6 +5750,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "09:00",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -5807,16 +5807,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -5875,6 +5865,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -5928,16 +5928,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "22:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -5996,6 +5986,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "22:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -6049,11 +6049,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [],
         "date": "2026-12-06"
@@ -6107,6 +6102,11 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -6160,16 +6160,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "10:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -6228,6 +6218,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "10:00",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -6278,16 +6278,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -6346,6 +6336,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -6396,16 +6396,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -6464,6 +6454,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -6517,16 +6517,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -6585,6 +6575,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "22:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -6638,16 +6638,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "09:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -6706,6 +6696,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "09:00",
+            "endTime": "23:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -6756,16 +6756,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "05:00",
-            "endTime": "23:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -6824,6 +6814,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "05:00",
+            "endTime": "23:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -6880,16 +6880,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "09:00",
-            "endTime": "21:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -6948,6 +6938,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "09:00",
+            "endTime": "21:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -6998,16 +6998,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -7066,6 +7056,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -7119,11 +7119,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [],
         "date": "2026-12-06"
@@ -7177,6 +7172,11 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -7230,16 +7230,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "10:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -7298,6 +7288,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "10:00",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -7345,16 +7345,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -7413,6 +7403,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -7469,16 +7469,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -7537,6 +7527,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -7593,16 +7593,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -7661,6 +7651,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -7717,16 +7717,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -7785,6 +7775,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -7841,16 +7841,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -7909,6 +7899,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -7965,20 +7965,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "01:00"
-          },
-          {
-            "openTime": "06:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -8041,6 +8027,20 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "01:00"
+          },
+          {
+            "openTime": "06:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -8097,16 +8097,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -8165,6 +8155,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -8221,16 +8221,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "05:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -8289,6 +8279,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "05:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -8345,16 +8345,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "10:30",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -8413,6 +8403,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "10:30",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -8463,16 +8463,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -8531,6 +8521,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -8584,11 +8584,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [],
         "date": "2026-12-06"
@@ -8642,6 +8637,11 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -8695,16 +8695,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -8763,6 +8753,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -8816,16 +8816,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "23:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -8884,6 +8874,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "23:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -8937,16 +8937,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -9005,6 +8995,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "23:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -9058,20 +9058,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "10:30"
-          },
-          {
-            "openTime": "10:31",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -9154,6 +9140,20 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "10:30"
+          },
+          {
+            "openTime": "10:31",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -9204,16 +9204,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "22:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -9272,6 +9262,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "22:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -9325,20 +9325,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "01:00"
-          },
-          {
-            "openTime": "07:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -9421,6 +9407,20 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "01:00"
+          },
+          {
+            "openTime": "07:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -9474,16 +9474,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -9542,6 +9532,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -9598,16 +9598,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -9666,6 +9656,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -9722,20 +9722,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "01:00"
-          },
-          {
-            "openTime": "05:30",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -9818,6 +9804,20 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "01:00"
+          },
+          {
+            "openTime": "05:30",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -9868,16 +9868,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -9936,6 +9926,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -9992,16 +9992,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-04"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -10068,6 +10058,16 @@
           }
         ],
         "date": "2026-12-10"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-11"
       }
     ],
     "tags": [
@@ -10120,16 +10120,6 @@
       "storeTimeZone": "Australia/Perth"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-04"
-      },
       {
         "dayOfWeek": "Saturday",
         "timePeriods": [
@@ -10189,6 +10179,16 @@
           }
         ],
         "date": "2026-12-10"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-11"
       }
     ],
     "tags": [
@@ -10242,16 +10242,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "07:30",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-04"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -10310,6 +10300,16 @@
           }
         ],
         "date": "2026-12-10"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "07:30",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-11"
       }
     ],
     "tags": [
@@ -10363,16 +10363,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-04"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -10431,6 +10421,16 @@
           }
         ],
         "date": "2026-12-10"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-11"
       }
     ],
     "tags": [
@@ -10484,16 +10484,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "10:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-04"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -10552,6 +10542,16 @@
           }
         ],
         "date": "2026-12-10"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "10:00",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-11"
       }
     ],
     "tags": [
@@ -10602,16 +10602,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "10:30",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-04"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -10670,6 +10660,16 @@
           }
         ],
         "date": "2026-12-10"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "10:30",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-11"
       }
     ],
     "tags": [
@@ -10716,16 +10716,6 @@
       "storeTimeZone": "Australia/Sydney"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
       {
         "dayOfWeek": "Sunday",
         "timePeriods": [
@@ -10785,6 +10775,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -10841,16 +10841,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -10909,6 +10899,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -10961,16 +10961,6 @@
       "storeTimeZone": "Australia/Brisbane"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
       {
         "dayOfWeek": "Sunday",
         "timePeriods": [
@@ -11030,6 +11020,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -11086,11 +11086,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [],
         "date": "2026-12-06"
@@ -11144,6 +11139,11 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -11194,16 +11194,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -11262,6 +11252,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -11318,16 +11318,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -11386,6 +11376,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "23:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -11439,16 +11439,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "05:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -11507,6 +11497,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "05:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -11563,16 +11563,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "10:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -11631,6 +11621,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "10:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -11678,16 +11678,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -11746,6 +11736,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -11799,16 +11799,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -11867,6 +11857,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -11923,16 +11923,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "11:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -11991,6 +11981,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "11:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -12041,16 +12041,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -12109,6 +12099,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "22:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -12162,11 +12162,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [],
         "date": "2026-12-06"
@@ -12220,6 +12215,11 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -12270,16 +12270,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "10:30",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -12338,6 +12328,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "10:30",
+            "endTime": "23:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -12388,16 +12388,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -12456,6 +12446,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -12512,16 +12512,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -12580,6 +12570,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -12636,16 +12636,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -12704,6 +12694,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "23:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -12754,16 +12754,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -12822,6 +12812,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -12878,16 +12878,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -12946,6 +12936,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -13002,20 +13002,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "01:00"
-          },
-          {
-            "openTime": "05:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -13098,6 +13084,20 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "01:00"
+          },
+          {
+            "openTime": "05:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -13154,16 +13154,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-04"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -13222,6 +13212,16 @@
           }
         ],
         "date": "2026-12-10"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-11"
       }
     ],
     "tags": [
@@ -13278,16 +13278,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -13346,6 +13336,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -13402,20 +13402,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "10:30"
-          },
-          {
-            "openTime": "10:31",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -13498,6 +13484,20 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "10:30"
+          },
+          {
+            "openTime": "10:31",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -13554,16 +13554,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "22:45"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -13622,6 +13612,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "22:45"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -13674,16 +13674,6 @@
       "storeTimeZone": "Australia/Sydney"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
       {
         "dayOfWeek": "Sunday",
         "timePeriods": [
@@ -13743,6 +13733,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -13799,16 +13799,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -13867,6 +13857,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -13923,11 +13923,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [],
         "date": "2026-12-06"
@@ -13981,6 +13976,11 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -14028,20 +14028,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "10:30"
-          },
-          {
-            "openTime": "10:31",
-            "endTime": "22:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -14124,6 +14110,20 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "10:30"
+          },
+          {
+            "openTime": "10:31",
+            "endTime": "22:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -14159,6 +14159,130 @@
     }
   },
   {
+    "name": "Glandore",
+    "address1": "130-136 Anzac Hwy",
+    "address2": null,
+    "city": "Glandore",
+    "postCode": "5037",
+    "state": "SA",
+    "longitude": 138.5691662,
+    "latitude": -34.9551005,
+    "phone": "(08) 8200 5523",
+    "formattedStoreName": null,
+    "disableStoreOrder": false,
+    "orderLink": "https://www.guzmanygomez.com.au/locations/glandore-dt/",
+    "orderingName": null,
+    "email": "glandore@gyg.com.au",
+    "googlePlaceId": "ChIJK0JMStbPsGoRdgH4pfz89I4",
+    "id": 937,
+    "timeZoneInfo": {
+      "storeTimeZone": "Australia/Adelaide"
+    },
+    "tradingHours": [
+      {
+        "dayOfWeek": "Sunday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:00"
+          }
+        ],
+        "date": "2026-12-06"
+      },
+      {
+        "dayOfWeek": "Monday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:00"
+          }
+        ],
+        "date": "2026-12-07"
+      },
+      {
+        "dayOfWeek": "Tuesday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:00"
+          }
+        ],
+        "date": "2026-12-08"
+      },
+      {
+        "dayOfWeek": "Wednesday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:00"
+          }
+        ],
+        "date": "2026-12-09"
+      },
+      {
+        "dayOfWeek": "Thursday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-10"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
+      }
+    ],
+    "tags": [
+      {
+        "tag": "Liquor"
+      },
+      {
+        "tag": "Coffee"
+      },
+      {
+        "tag": "Breakfast"
+      },
+      {
+        "tag": "Drive thru"
+      },
+      {
+        "tag": "Wheelchair accessible"
+      },
+      {
+        "tag": "Pickup"
+      }
+    ],
+    "surcharges": [],
+    "orderingId": "156",
+    "deliveryPartners": {
+      "availablePartners": [
+        {
+          "name": "Pickup",
+          "link": null
+        }
+      ],
+      "unavailableMessage": "None are available at this restaurant."
+    }
+  },
+  {
     "name": "Carousel",
     "address1": "1382 Albany Hwy",
     "address2": null,
@@ -14179,16 +14303,6 @@
       "storeTimeZone": "Australia/Perth"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-04"
-      },
       {
         "dayOfWeek": "Saturday",
         "timePeriods": [
@@ -14248,6 +14362,16 @@
           }
         ],
         "date": "2026-12-10"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-11"
       }
     ],
     "tags": [
@@ -14304,16 +14428,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -14372,6 +14486,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -14428,16 +14552,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -14496,6 +14610,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "22:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -14546,16 +14670,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -14614,6 +14728,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "23:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -14667,16 +14791,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:30",
-            "endTime": "21:25"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -14735,6 +14849,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:30",
+            "endTime": "21:25"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -14788,16 +14912,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -14856,6 +14970,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -14906,16 +15030,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -14974,6 +15088,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -15030,16 +15154,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -15098,6 +15212,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -15154,16 +15278,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -15222,6 +15336,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -15278,16 +15402,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -15346,6 +15460,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -15402,16 +15526,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -15470,6 +15584,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -15526,16 +15650,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -15594,6 +15708,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -15650,16 +15774,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -15718,6 +15832,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -15774,16 +15898,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -15842,6 +15956,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -15898,16 +16022,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -15966,6 +16080,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -16022,16 +16146,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -16090,6 +16204,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -16125,36 +16249,26 @@
     }
   },
   {
-    "name": "Malvern East",
-    "address1": "647-651 Waverley Rd",
+    "name": "Virginia",
+    "address1": "2125 Sandgate Rd",
     "address2": null,
-    "city": "Malvern East",
-    "postCode": "3145",
-    "state": "VIC",
-    "longitude": 145.090371,
-    "latitude": -37.8797043,
-    "phone": "(03) 7037 7985",
+    "city": "Boondall",
+    "postCode": "4034",
+    "state": "QLD",
+    "longitude": 153.0619946,
+    "latitude": -27.3632149,
+    "phone": "(07) 21043887 ",
     "formattedStoreName": null,
     "disableStoreOrder": false,
-    "orderLink": "https://www.guzmanygomez.com.au/locations/malvern-east-dt/",
+    "orderLink": "https://www.guzmanygomez.com.au/locations/virginia-dt/",
     "orderingName": null,
-    "email": "malverneast@gyg.com.au",
-    "googlePlaceId": "ChIJadFOSf9r1moRTI7v5DK9TQw",
-    "id": 1005,
+    "email": "virginia@gyg.com.au",
+    "googlePlaceId": "ChIJp2W8LxPjk2sRNFXFAU71EH0",
+    "id": 1004,
     "timeZoneInfo": {
-      "storeTimeZone": "Australia/Melbourne"
+      "storeTimeZone": "Australia/Brisbane"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
       {
         "dayOfWeek": "Sunday",
         "timePeriods": [
@@ -16214,6 +16328,137 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
+      }
+    ],
+    "tags": [
+      {
+        "tag": "Liquor"
+      },
+      {
+        "tag": "Coffee"
+      },
+      {
+        "tag": "Breakfast"
+      },
+      {
+        "tag": "Wheelchair accessible"
+      },
+      {
+        "tag": "Pickup"
+      }
+    ],
+    "surcharges": [],
+    "orderingId": "174",
+    "deliveryPartners": {
+      "availablePartners": [
+        {
+          "name": "Pickup",
+          "link": null
+        }
+      ],
+      "unavailableMessage": "None are available at this restaurant."
+    }
+  },
+  {
+    "name": "Malvern East",
+    "address1": "647-651 Waverley Rd",
+    "address2": null,
+    "city": "Malvern East",
+    "postCode": "3145",
+    "state": "VIC",
+    "longitude": 145.090371,
+    "latitude": -37.8797043,
+    "phone": "(03) 7037 7985",
+    "formattedStoreName": null,
+    "disableStoreOrder": false,
+    "orderLink": "https://www.guzmanygomez.com.au/locations/malvern-east-dt/",
+    "orderingName": null,
+    "email": "malverneast@gyg.com.au",
+    "googlePlaceId": "ChIJadFOSf9r1moRTI7v5DK9TQw",
+    "id": 1005,
+    "timeZoneInfo": {
+      "storeTimeZone": "Australia/Melbourne"
+    },
+    "tradingHours": [
+      {
+        "dayOfWeek": "Sunday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-06"
+      },
+      {
+        "dayOfWeek": "Monday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-07"
+      },
+      {
+        "dayOfWeek": "Tuesday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-08"
+      },
+      {
+        "dayOfWeek": "Wednesday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-09"
+      },
+      {
+        "dayOfWeek": "Thursday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-10"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -16270,20 +16515,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "10:30"
-          },
-          {
-            "openTime": "10:31",
-            "endTime": "23:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -16366,6 +16597,20 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "10:30"
+          },
+          {
+            "openTime": "10:31",
+            "endTime": "23:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -16419,16 +16664,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -16487,6 +16722,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "22:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -16543,16 +16788,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -16611,6 +16846,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -16667,16 +16912,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -16735,6 +16970,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -16791,16 +17036,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -16859,6 +17094,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -16915,16 +17160,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:30",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -16983,6 +17218,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:30",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -17036,16 +17281,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -17104,6 +17339,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -17160,16 +17405,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -17228,6 +17463,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -17284,16 +17529,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-04"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -17352,6 +17587,16 @@
           }
         ],
         "date": "2026-12-10"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-11"
       }
     ],
     "tags": [
@@ -17408,16 +17653,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -17476,6 +17711,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -17532,16 +17777,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -17600,6 +17835,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -17656,16 +17901,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -17724,6 +17959,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -17780,16 +18025,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -17848,6 +18083,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -17904,16 +18149,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -17972,6 +18207,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -18028,16 +18273,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "05:00",
-            "endTime": "23:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -18096,6 +18331,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "05:00",
+            "endTime": "23:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -18151,16 +18396,6 @@
       "storeTimeZone": "Australia/Perth"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-04"
-      },
       {
         "dayOfWeek": "Saturday",
         "timePeriods": [
@@ -18220,6 +18455,16 @@
           }
         ],
         "date": "2026-12-10"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-11"
       }
     ],
     "tags": [
@@ -18279,16 +18524,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -18347,6 +18582,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -18403,16 +18648,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "23:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -18471,6 +18706,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "23:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -18523,16 +18768,6 @@
       "storeTimeZone": "Australia/Perth"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-04"
-      },
       {
         "dayOfWeek": "Saturday",
         "timePeriods": [
@@ -18592,6 +18827,16 @@
           }
         ],
         "date": "2026-12-10"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-11"
       }
     ],
     "tags": [
@@ -18648,16 +18893,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -18716,6 +18951,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -18772,16 +19017,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -18840,6 +19075,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -18896,16 +19141,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -18964,6 +19199,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -19020,16 +19265,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -19088,6 +19323,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -19144,16 +19389,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "05:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -19212,6 +19447,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "05:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -19268,16 +19513,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -19352,6 +19587,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -19408,16 +19653,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -19476,6 +19711,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -19529,16 +19774,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -19597,6 +19832,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -19653,16 +19898,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -19721,6 +19956,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -19777,16 +20022,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -19845,6 +20080,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -19901,16 +20146,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -19969,6 +20204,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "22:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -20022,16 +20267,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -20090,6 +20325,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -20143,16 +20388,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -20211,6 +20446,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -20267,16 +20512,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -20335,6 +20570,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -20391,16 +20636,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -20459,6 +20694,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "22:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -20515,16 +20760,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -20583,6 +20818,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -20639,16 +20884,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -20707,6 +20942,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -20763,16 +21008,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -20831,6 +21066,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -20887,16 +21132,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -20955,6 +21190,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "22:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -21008,16 +21253,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -21076,6 +21311,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -21132,20 +21377,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "00:55"
-          },
-          {
-            "openTime": "07:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -21208,6 +21439,20 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "00:55"
+          },
+          {
+            "openTime": "07:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -21261,16 +21506,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -21329,6 +21564,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -21385,16 +21630,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -21453,6 +21688,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -21509,16 +21754,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:55"
-          }
-        ],
-        "date": "2026-12-04"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -21577,6 +21812,16 @@
           }
         ],
         "date": "2026-12-10"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:55"
+          }
+        ],
+        "date": "2026-12-11"
       }
     ],
     "tags": [
@@ -21633,16 +21878,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -21701,6 +21936,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -21757,16 +22002,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -21825,6 +22060,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -21881,20 +22126,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "00:55"
-          },
-          {
-            "openTime": "06:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -21957,6 +22188,20 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "00:55"
+          },
+          {
+            "openTime": "06:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -22013,20 +22258,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "10:30"
-          },
-          {
-            "openTime": "10:31",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -22109,6 +22340,20 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "10:30"
+          },
+          {
+            "openTime": "10:31",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -22162,16 +22407,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -22230,6 +22465,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -22286,16 +22531,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -22354,6 +22589,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -22410,16 +22655,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -22478,6 +22713,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -22531,16 +22776,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -22599,6 +22834,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "22:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -22655,16 +22900,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -22723,6 +22958,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "23:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -22776,16 +23021,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -22844,6 +23079,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -22900,16 +23145,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "05:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -22968,6 +23203,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "05:00",
+            "endTime": "23:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -23024,16 +23269,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -23092,6 +23327,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -23148,16 +23393,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "05:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -23216,6 +23451,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "05:00",
+            "endTime": "23:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -23272,16 +23517,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -23340,6 +23575,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -23396,20 +23641,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "10:30"
-          },
-          {
-            "openTime": "10:31",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -23492,6 +23723,20 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "10:30"
+          },
+          {
+            "openTime": "10:31",
+            "endTime": "23:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -23548,16 +23793,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "21:50"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -23616,6 +23851,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "21:50"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -23669,16 +23914,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -23737,6 +23972,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -23793,16 +24038,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -23861,6 +24096,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -23917,16 +24162,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -23985,6 +24220,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -24041,16 +24286,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -24109,6 +24344,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -24162,16 +24407,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -24230,6 +24465,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -24286,16 +24531,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "05:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -24354,6 +24589,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "05:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -24410,16 +24655,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -24478,6 +24713,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "22:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -24531,16 +24776,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -24599,6 +24834,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -24646,16 +24891,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -24714,6 +24949,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -24770,16 +25015,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -24838,6 +25073,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -24888,16 +25133,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -24956,6 +25191,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -25006,16 +25251,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -25074,6 +25309,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -25130,16 +25375,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -25198,6 +25433,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -25245,16 +25490,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -25313,6 +25548,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -25366,16 +25611,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -25434,6 +25669,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -25486,20 +25731,6 @@
       "storeTimeZone": "Australia/Melbourne"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "02:00"
-          },
-          {
-            "openTime": "09:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
       {
         "dayOfWeek": "Sunday",
         "timePeriods": [
@@ -25567,6 +25798,20 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "02:00"
+          },
+          {
+            "openTime": "09:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -25617,16 +25862,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -25685,6 +25920,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -25732,16 +25977,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -25800,6 +26035,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -25856,20 +26101,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "01:00"
-          },
-          {
-            "openTime": "06:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -25952,6 +26183,20 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "01:00"
+          },
+          {
+            "openTime": "06:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -26008,16 +26253,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-04"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -26084,6 +26319,16 @@
           }
         ],
         "date": "2026-12-10"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-11"
       }
     ],
     "tags": [
@@ -26140,16 +26385,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "05:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -26208,6 +26443,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "05:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -26264,16 +26509,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -26332,6 +26567,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "22:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -26382,16 +26627,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -26450,6 +26685,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -26506,20 +26751,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "01:00"
-          },
-          {
-            "openTime": "08:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -26582,6 +26813,20 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "01:00"
+          },
+          {
+            "openTime": "08:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -26635,16 +26880,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -26703,6 +26938,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "22:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -26756,16 +27001,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -26824,6 +27059,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "23:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -26880,16 +27125,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -26948,6 +27183,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -27004,16 +27249,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -27072,6 +27307,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -27125,16 +27370,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -27193,6 +27428,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -27249,16 +27494,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -27317,6 +27552,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -27370,20 +27615,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "01:00"
-          },
-          {
-            "openTime": "06:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-04"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -27466,6 +27697,20 @@
           }
         ],
         "date": "2026-12-10"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "01:00"
+          },
+          {
+            "openTime": "06:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-11"
       }
     ],
     "tags": [
@@ -27515,16 +27760,6 @@
       "storeTimeZone": "Australia/Melbourne"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
       {
         "dayOfWeek": "Sunday",
         "timePeriods": [
@@ -27584,6 +27819,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -27640,16 +27885,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -27708,6 +27943,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -27764,16 +28009,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -27832,6 +28067,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -27885,16 +28130,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -27953,6 +28188,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -28009,16 +28254,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "21:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -28077,6 +28312,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "21:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -28130,16 +28375,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -28198,6 +28433,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -28254,16 +28499,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -28322,6 +28557,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -28378,16 +28623,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -28446,6 +28681,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -28499,16 +28744,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -28567,6 +28802,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -28623,16 +28868,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -28691,6 +28926,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -28747,20 +28992,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "01:00"
-          },
-          {
-            "openTime": "06:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -28823,6 +29054,20 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "01:00"
+          },
+          {
+            "openTime": "06:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -28879,16 +29124,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -28947,6 +29182,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -29003,16 +29248,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "22:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -29071,6 +29306,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "22:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -29127,16 +29372,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "22:59"
-          }
-        ],
-        "date": "2026-12-04"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -29195,6 +29430,16 @@
           }
         ],
         "date": "2026-12-10"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "22:59"
+          }
+        ],
+        "date": "2026-12-11"
       }
     ],
     "tags": [
@@ -29251,16 +29496,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "09:00",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-04"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -29319,6 +29554,16 @@
           }
         ],
         "date": "2026-12-10"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "09:00",
+            "endTime": "22:00"
+          }
+        ],
+        "date": "2026-12-11"
       }
     ],
     "tags": [
@@ -29348,36 +29593,26 @@
     }
   },
   {
-    "name": "Dickson",
-    "address1": " 36 Badham Street",
-    "address2": "Shop 1 & 2, Dickson Village",
-    "city": "Dickson ",
-    "postCode": "2602",
-    "state": "ACT",
-    "longitude": 149.1386426,
-    "latitude": -35.249281,
-    "phone": "+61 261893006",
+    "name": "Carlingford",
+    "address1": "T103 Carlingford Court, Pennant Hills Road",
+    "address2": "",
+    "city": "Carlingford NSW ",
+    "postCode": "2118",
+    "state": "NSW",
+    "longitude": 151.05199509,
+    "latitude": -33.7768089,
+    "phone": "+61 272383429",
     "formattedStoreName": null,
     "disableStoreOrder": false,
-    "orderLink": "https://www.guzmanygomez.com.au/locations/dickson/",
+    "orderLink": "https://www.guzmanygomez.com.au/locations/carlingford/",
     "orderingName": null,
-    "email": "Dickson@gyg.com.au",
-    "googlePlaceId": "ChIJqbOXepJTFmsRsc0fe5fK79k",
-    "id": 1170,
+    "email": "carlingford@gyg.com.au",
+    "googlePlaceId": "ChIJb3LzBkmlEmsRPvzgIem9cm4",
+    "id": 1169,
     "timeZoneInfo": {
-      "storeTimeZone": "Australia/ACT"
+      "storeTimeZone": "Australia/Sydney"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
       {
         "dayOfWeek": "Sunday",
         "timePeriods": [
@@ -29437,6 +29672,137 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "22:00"
+          }
+        ],
+        "date": "2026-12-12"
+      }
+    ],
+    "tags": [
+      {
+        "tag": "Liquor"
+      },
+      {
+        "tag": "Coffee"
+      },
+      {
+        "tag": "Breakfast"
+      },
+      {
+        "tag": "Wheelchair accessible"
+      },
+      {
+        "tag": "Pickup"
+      }
+    ],
+    "surcharges": [],
+    "orderingId": "291",
+    "deliveryPartners": {
+      "availablePartners": [
+        {
+          "name": "Pickup",
+          "link": null
+        }
+      ],
+      "unavailableMessage": "None are available at this restaurant."
+    }
+  },
+  {
+    "name": "Dickson",
+    "address1": " 36 Badham Street",
+    "address2": "Shop 1 & 2, Dickson Village",
+    "city": "Dickson ",
+    "postCode": "2602",
+    "state": "ACT",
+    "longitude": 149.1386426,
+    "latitude": -35.249281,
+    "phone": "+61 261893006",
+    "formattedStoreName": null,
+    "disableStoreOrder": false,
+    "orderLink": "https://www.guzmanygomez.com.au/locations/dickson/",
+    "orderingName": null,
+    "email": "Dickson@gyg.com.au",
+    "googlePlaceId": "ChIJqbOXepJTFmsRsc0fe5fK79k",
+    "id": 1170,
+    "timeZoneInfo": {
+      "storeTimeZone": "Australia/ACT"
+    },
+    "tradingHours": [
+      {
+        "dayOfWeek": "Sunday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "22:00"
+          }
+        ],
+        "date": "2026-12-06"
+      },
+      {
+        "dayOfWeek": "Monday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "22:00"
+          }
+        ],
+        "date": "2026-12-07"
+      },
+      {
+        "dayOfWeek": "Tuesday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "22:00"
+          }
+        ],
+        "date": "2026-12-08"
+      },
+      {
+        "dayOfWeek": "Wednesday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "22:00"
+          }
+        ],
+        "date": "2026-12-09"
+      },
+      {
+        "dayOfWeek": "Thursday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "22:00"
+          }
+        ],
+        "date": "2026-12-10"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "22:00"
+          }
+        ],
+        "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "22:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -29490,16 +29856,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "05:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -29558,6 +29914,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "05:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -29614,16 +29980,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -29682,6 +30038,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -29738,16 +30104,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -29806,6 +30162,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -29862,16 +30228,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-04"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -29938,6 +30294,16 @@
           }
         ],
         "date": "2026-12-10"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-11"
       }
     ],
     "tags": [
@@ -29994,16 +30360,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "05:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -30062,6 +30418,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "05:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -30118,16 +30484,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -30186,6 +30542,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -30242,16 +30608,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -30310,6 +30666,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -30363,16 +30729,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -30431,6 +30787,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "22:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -30484,16 +30850,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -30552,6 +30908,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -30605,20 +30971,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "10:29"
-          },
-          {
-            "openTime": "10:30",
-            "endTime": "22:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -30685,6 +31037,20 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "10:29"
+          },
+          {
+            "openTime": "10:30",
+            "endTime": "22:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -30732,16 +31098,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -30800,6 +31156,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -30853,16 +31219,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -30921,6 +31277,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -30977,16 +31343,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -31045,6 +31401,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -31101,16 +31467,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:59"
-          }
-        ],
-        "date": "2026-12-04"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -31169,6 +31525,16 @@
           }
         ],
         "date": "2026-12-10"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:59"
+          }
+        ],
+        "date": "2026-12-11"
       }
     ],
     "tags": [
@@ -31222,20 +31588,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "00:55"
-          },
-          {
-            "openTime": "07:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -31318,6 +31670,20 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "00:55"
+          },
+          {
+            "openTime": "07:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -31371,16 +31737,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -31439,6 +31795,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -31489,20 +31855,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "10:29"
-          },
-          {
-            "openTime": "10:30",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -31585,6 +31937,20 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "10:29"
+          },
+          {
+            "openTime": "10:30",
+            "endTime": "23:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -31638,16 +32004,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "09:00",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-04"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -31706,6 +32062,16 @@
           }
         ],
         "date": "2026-12-10"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "09:00",
+            "endTime": "22:00"
+          }
+        ],
+        "date": "2026-12-11"
       }
     ],
     "tags": [
@@ -31756,16 +32122,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "23:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -31824,6 +32180,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "23:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -31874,16 +32240,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -31942,6 +32298,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -31992,16 +32358,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -32060,6 +32416,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "23:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -32113,16 +32479,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -32181,6 +32537,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "22:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -32228,20 +32594,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "10:25"
-          },
-          {
-            "openTime": "10:30",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -32324,6 +32676,20 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "10:25"
+          },
+          {
+            "openTime": "10:30",
+            "endTime": "22:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -32374,16 +32740,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -32442,6 +32798,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:00"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
@@ -32495,16 +32861,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-05"
-      },
-      {
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
@@ -32563,6 +32919,16 @@
           }
         ],
         "date": "2026-12-11"
+      },
+      {
+        "dayOfWeek": "Saturday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-12"
       }
     ],
     "tags": [
