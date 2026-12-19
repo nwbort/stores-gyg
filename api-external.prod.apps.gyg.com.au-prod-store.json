@@ -4611,160 +4611,6 @@
     }
   },
   {
-    "name": "St Ives",
-    "address1": "164 Mona Vale Rd",
-    "address2": null,
-    "city": "St. Ives",
-    "postCode": "2075",
-    "state": "NSW",
-    "longitude": 151.1570112,
-    "latitude": -33.7307758,
-    "phone": "(02) 8004 3026",
-    "formattedStoreName": null,
-    "disableStoreOrder": false,
-    "orderLink": "https://www.guzmanygomez.com.au/locations/St-Ives/",
-    "orderingName": null,
-    "email": "stives@gyg.com.au",
-    "googlePlaceId": "ChIJ41FfZROoEmsRwFPOPqEY6V0",
-    "id": 838,
-    "timeZoneInfo": {
-      "storeTimeZone": "Australia/Sydney"
-    },
-    "tradingHours": [
-      {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "10:30"
-          },
-          {
-            "openTime": "10:31",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-19"
-      },
-      {
-        "dayOfWeek": "Sunday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "10:30"
-          },
-          {
-            "openTime": "10:31",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-20"
-      },
-      {
-        "dayOfWeek": "Monday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "10:30"
-          },
-          {
-            "openTime": "10:31",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-21"
-      },
-      {
-        "dayOfWeek": "Tuesday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "10:30"
-          },
-          {
-            "openTime": "10:31",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-22"
-      },
-      {
-        "dayOfWeek": "Wednesday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "10:30"
-          },
-          {
-            "openTime": "10:31",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-23"
-      },
-      {
-        "dayOfWeek": "Thursday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "20:00"
-          }
-        ],
-        "date": "2026-12-24"
-      },
-      {
-        "dayOfWeek": "Friday",
-        "timePeriods": [],
-        "date": "2026-12-25"
-      }
-    ],
-    "tags": [
-      {
-        "tag": "Coffee"
-      },
-      {
-        "tag": "Breakfast"
-      },
-      {
-        "tag": "Wheelchair accessible"
-      },
-      {
-        "tag": "Pickup"
-      }
-    ],
-    "surcharges": [
-      {
-        "surchargeName": "15% Public Holiday Surcharge",
-        "surchargeDescription": "15% Public Holiday Surcharge Applies",
-        "surchargeAmount": null,
-        "surchargePercentage": 15,
-        "startDateTime": "2026-12-25T13:00:00.000Z",
-        "finishDateTime": "2026-12-26T12:59:59.000Z",
-        "startDateTimeTs": 1798203600,
-        "finishDateTimeTs": 1798289999
-      },
-      {
-        "surchargeName": "15% Public Holiday Surcharge",
-        "surchargeDescription": "15% Public Holiday Surcharge Applies",
-        "surchargeAmount": null,
-        "surchargePercentage": 15,
-        "startDateTime": "2026-12-24T13:00:00.000Z",
-        "finishDateTime": "2026-12-25T12:59:59.000Z",
-        "startDateTimeTs": 1798117200,
-        "finishDateTimeTs": 1798203599
-      }
-    ],
-    "orderingId": "46",
-    "deliveryPartners": {
-      "availablePartners": [
-        {
-          "name": "Pickup",
-          "link": null
-        }
-      ],
-      "unavailableMessage": "None are available at this restaurant."
-    }
-  },
-  {
     "name": "Werrington",
     "address1": "4 Dunheved Rd",
     "address2": null,
@@ -5241,20 +5087,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "10:30"
-          },
-          {
-            "openTime": "10:31",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -5333,6 +5165,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -5353,6 +5190,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -5406,16 +5253,6 @@
       "storeTimeZone": "Australia/Brisbane"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
       {
         "dayOfWeek": "Saturday",
         "timePeriods": [
@@ -5475,6 +5312,16 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -5495,6 +5342,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -5548,16 +5405,6 @@
       "storeTimeZone": "Australia/Brisbane"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "08:30",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
       {
         "dayOfWeek": "Saturday",
         "timePeriods": [
@@ -5617,6 +5464,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -5634,6 +5486,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -5688,16 +5550,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "07:30",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -5756,6 +5608,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -5776,6 +5633,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -5830,16 +5697,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -5898,6 +5755,16 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -5918,6 +5785,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -5972,16 +5849,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -6040,6 +5907,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -6060,6 +5932,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -6114,16 +5996,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "09:00",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -6182,6 +6054,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -6199,6 +6076,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -6253,16 +6140,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -6321,6 +6198,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -6341,6 +6223,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -6395,16 +6287,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "09:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -6463,6 +6345,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -6477,6 +6364,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -6531,16 +6428,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -6599,6 +6486,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -6619,6 +6511,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -6673,16 +6575,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "22:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -6741,6 +6633,16 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "22:59"
+          }
+        ],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -6761,6 +6663,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -6815,16 +6727,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "21:00"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [],
         "date": "2026-12-19"
@@ -6832,27 +6734,32 @@
       {
         "dayOfWeek": "Sunday",
         "timePeriods": [],
-        "date": "2026-12-20"
+        "date": "2026-12-19"
       },
       {
         "dayOfWeek": "Monday",
         "timePeriods": [],
-        "date": "2026-12-21"
+        "date": "2026-12-19"
       },
       {
         "dayOfWeek": "Tuesday",
         "timePeriods": [],
-        "date": "2026-12-22"
+        "date": "2026-12-19"
       },
       {
         "dayOfWeek": "Wednesday",
         "timePeriods": [],
-        "date": "2026-12-23"
+        "date": "2026-12-19"
       },
       {
         "dayOfWeek": "Thursday",
         "timePeriods": [],
-        "date": "2026-12-24"
+        "date": "2026-12-19"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-19"
       }
     ],
     "tags": [
@@ -6873,6 +6780,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -6927,16 +6844,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "10:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -6995,6 +6902,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -7012,6 +6924,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -7066,16 +6988,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -7134,6 +7046,16 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -7151,6 +7073,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -7205,16 +7137,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -7273,6 +7195,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -7293,6 +7220,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -7346,16 +7283,6 @@
       "storeTimeZone": "Australia/Brisbane"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-18"
-      },
       {
         "dayOfWeek": "Saturday",
         "timePeriods": [
@@ -7415,6 +7342,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -7435,6 +7367,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -7489,16 +7431,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "09:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -7557,6 +7489,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -7574,6 +7511,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -7628,16 +7575,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "05:00",
-            "endTime": "23:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -7696,6 +7633,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -7719,6 +7661,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -7773,16 +7725,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "09:00",
-            "endTime": "21:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -7841,6 +7783,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -7858,6 +7805,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -7912,16 +7869,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -7980,6 +7927,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -8000,6 +7952,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -8054,16 +8016,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "16:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [],
         "date": "2026-12-19"
@@ -8071,27 +8023,32 @@
       {
         "dayOfWeek": "Sunday",
         "timePeriods": [],
-        "date": "2026-12-20"
+        "date": "2026-12-19"
       },
       {
         "dayOfWeek": "Monday",
         "timePeriods": [],
-        "date": "2026-12-21"
+        "date": "2026-12-19"
       },
       {
         "dayOfWeek": "Tuesday",
         "timePeriods": [],
-        "date": "2026-12-22"
+        "date": "2026-12-19"
       },
       {
         "dayOfWeek": "Wednesday",
         "timePeriods": [],
-        "date": "2026-12-23"
+        "date": "2026-12-19"
       },
       {
         "dayOfWeek": "Thursday",
         "timePeriods": [],
-        "date": "2026-12-24"
+        "date": "2026-12-19"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-19"
       }
     ],
     "tags": [
@@ -8112,6 +8069,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -8166,16 +8133,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "10:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -8234,6 +8191,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -8248,6 +8210,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -8302,16 +8274,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -8370,6 +8332,16 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -8393,6 +8365,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -8446,16 +8428,6 @@
       "storeTimeZone": "Australia/Brisbane"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
       {
         "dayOfWeek": "Saturday",
         "timePeriods": [
@@ -8515,6 +8487,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -8538,6 +8515,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -8591,16 +8578,6 @@
       "storeTimeZone": "Australia/Brisbane"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
       {
         "dayOfWeek": "Saturday",
         "timePeriods": [
@@ -8660,6 +8637,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -8683,6 +8665,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -8737,16 +8729,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -8805,6 +8787,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -8828,6 +8815,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -8882,16 +8879,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -8950,6 +8937,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -8973,6 +8965,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -9027,16 +9029,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -9103,6 +9095,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -9126,6 +9123,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -9179,16 +9186,6 @@
       "storeTimeZone": "Australia/Brisbane"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
       {
         "dayOfWeek": "Saturday",
         "timePeriods": [
@@ -9248,6 +9245,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -9271,6 +9273,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -9324,16 +9336,6 @@
       "storeTimeZone": "Australia/Brisbane"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "05:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
       {
         "dayOfWeek": "Saturday",
         "timePeriods": [
@@ -9393,6 +9395,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -9416,6 +9423,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -9474,7 +9491,7 @@
         "timePeriods": [
           {
             "openTime": "10:30",
-            "endTime": "22:55"
+            "endTime": "23:45"
           }
         ],
         "date": "2026-12-19"
@@ -9484,7 +9501,7 @@
         "timePeriods": [
           {
             "openTime": "10:30",
-            "endTime": "21:55"
+            "endTime": "23:45"
           }
         ],
         "date": "2026-12-20"
@@ -9494,7 +9511,7 @@
         "timePeriods": [
           {
             "openTime": "10:30",
-            "endTime": "21:55"
+            "endTime": "23:45"
           }
         ],
         "date": "2026-12-21"
@@ -9504,7 +9521,7 @@
         "timePeriods": [
           {
             "openTime": "10:30",
-            "endTime": "21:55"
+            "endTime": "23:45"
           }
         ],
         "date": "2026-12-22"
@@ -10420,69 +10437,39 @@
         "timePeriods": [
           {
             "openTime": "08:00",
-            "endTime": "22:00"
+            "endTime": "10:30"
           }
         ],
         "date": "2026-12-19"
       },
       {
         "dayOfWeek": "Sunday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "22:00"
-          }
-        ],
+        "timePeriods": [],
         "date": "2026-12-20"
       },
       {
         "dayOfWeek": "Monday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "22:00"
-          }
-        ],
+        "timePeriods": [],
         "date": "2026-12-21"
       },
       {
         "dayOfWeek": "Tuesday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "22:00"
-          }
-        ],
+        "timePeriods": [],
         "date": "2026-12-22"
       },
       {
         "dayOfWeek": "Wednesday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "22:00"
-          }
-        ],
+        "timePeriods": [],
         "date": "2026-12-23"
       },
       {
         "dayOfWeek": "Thursday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "22:00"
-          }
-        ],
+        "timePeriods": [],
         "date": "2026-12-24"
       },
       {
         "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "22:00"
-          }
-        ],
+        "timePeriods": [],
         "date": "2026-12-25"
       }
     ],
@@ -10922,19 +10909,14 @@
         "timePeriods": [
           {
             "openTime": "06:00",
-            "endTime": "23:59"
+            "endTime": "22:00"
           }
         ],
         "date": "2026-12-24"
       },
       {
         "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:59"
-          }
-        ],
+        "timePeriods": [],
         "date": "2026-12-25"
       }
     ],
@@ -11233,7 +11215,7 @@
         "dayOfWeek": "Thursday",
         "timePeriods": [
           {
-            "openTime": "00:00",
+            "openTime": "04:00",
             "endTime": "23:59"
           }
         ],
@@ -11241,12 +11223,7 @@
       },
       {
         "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
+        "timePeriods": [],
         "date": "2026-12-25"
       }
     ],
@@ -11325,16 +11302,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "08:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -11401,6 +11368,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -11421,6 +11393,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T16:00:00.000Z",
+        "finishDateTime": "2026-12-26T15:59:59.000Z",
+        "startDateTimeTs": 1798214400,
+        "finishDateTimeTs": 1798300799
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -11465,16 +11447,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -11533,6 +11505,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -11553,6 +11530,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T16:00:00.000Z",
+        "finishDateTime": "2026-12-26T15:59:59.000Z",
+        "startDateTimeTs": 1798214400,
+        "finishDateTimeTs": 1798300799
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -11597,16 +11584,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "07:30",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -11665,6 +11642,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -11685,6 +11667,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T16:00:00.000Z",
+        "finishDateTime": "2026-12-26T15:59:59.000Z",
+        "startDateTimeTs": 1798214400,
+        "finishDateTimeTs": 1798300799
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -11729,16 +11721,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -11797,6 +11779,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -11817,6 +11804,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T16:00:00.000Z",
+        "finishDateTime": "2026-12-26T15:59:59.000Z",
+        "startDateTimeTs": 1798214400,
+        "finishDateTimeTs": 1798300799
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -11861,16 +11858,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "10:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -11929,6 +11916,16 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "10:00",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -11946,6 +11943,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T16:00:00.000Z",
+        "finishDateTime": "2026-12-26T15:59:59.000Z",
+        "startDateTimeTs": 1798214400,
+        "finishDateTimeTs": 1798300799
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -11989,16 +11996,6 @@
       "storeTimeZone": "Australia/Perth"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "10:30",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
       {
         "dayOfWeek": "Saturday",
         "timePeriods": [
@@ -12058,6 +12055,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -12072,6 +12074,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T16:00:00.000Z",
+        "finishDateTime": "2026-12-26T15:59:59.000Z",
+        "startDateTimeTs": 1798214400,
+        "finishDateTimeTs": 1798300799
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -12256,16 +12268,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -12324,6 +12326,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -12344,6 +12351,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:30:00.000Z",
+        "finishDateTime": "2026-12-26T14:29:59.000Z",
+        "startDateTimeTs": 1798209000,
+        "finishDateTimeTs": 1798295399
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -12398,16 +12415,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -12466,6 +12473,16 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -12489,6 +12506,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -12543,16 +12570,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -12611,6 +12628,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -12634,6 +12656,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -12825,16 +12857,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "05:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -12893,6 +12915,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -12916,6 +12943,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -13243,16 +13280,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -13311,6 +13338,16 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -13334,6 +13371,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T13:30:00.000Z",
+        "finishDateTime": "2026-12-26T13:29:59.000Z",
+        "startDateTimeTs": 1798205400,
+        "finishDateTimeTs": 1798291799
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -13388,16 +13435,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "10:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -13456,6 +13493,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -13473,6 +13515,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T13:30:00.000Z",
+        "finishDateTime": "2026-12-26T13:29:59.000Z",
+        "startDateTimeTs": 1798205400,
+        "finishDateTimeTs": 1798291799
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -13902,16 +13954,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -13970,6 +14012,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -13993,6 +14040,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -14047,16 +14104,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -14115,6 +14162,16 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -14138,6 +14195,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -14192,16 +14259,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -14260,6 +14317,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -14277,6 +14339,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T13:30:00.000Z",
+        "finishDateTime": "2026-12-26T13:29:59.000Z",
+        "startDateTimeTs": 1798205400,
+        "finishDateTimeTs": 1798291799
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -14331,16 +14403,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -14399,6 +14461,16 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -14422,6 +14494,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T13:30:00.000Z",
+        "finishDateTime": "2026-12-26T13:29:59.000Z",
+        "startDateTimeTs": 1798205400,
+        "finishDateTimeTs": 1798291799
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -14476,16 +14558,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -14544,6 +14616,16 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:59"
+          }
+        ],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -14567,6 +14649,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -14620,20 +14712,6 @@
       "storeTimeZone": "Australia/Brisbane"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "01:00"
-          },
-          {
-            "openTime": "05:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
       {
         "dayOfWeek": "Saturday",
         "timePeriods": [
@@ -14717,6 +14795,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -14740,6 +14823,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -14793,16 +14886,6 @@
       "storeTimeZone": "Australia/Perth"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
       {
         "dayOfWeek": "Saturday",
         "timePeriods": [
@@ -14862,6 +14945,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -14885,6 +14973,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T16:00:00.000Z",
+        "finishDateTime": "2026-12-26T15:59:59.000Z",
+        "startDateTimeTs": 1798214400,
+        "finishDateTimeTs": 1798300799
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -15511,16 +15609,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -15579,6 +15667,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -15602,6 +15695,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -15921,16 +16024,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -15989,6 +16082,16 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -16012,6 +16115,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T13:30:00.000Z",
+        "finishDateTime": "2026-12-26T13:29:59.000Z",
+        "startDateTimeTs": 1798205400,
+        "finishDateTimeTs": 1798291799
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -16066,16 +16179,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -16134,6 +16237,16 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -16157,6 +16270,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T16:00:00.000Z",
+        "finishDateTime": "2026-12-26T15:59:59.000Z",
+        "startDateTimeTs": 1798214400,
+        "finishDateTimeTs": 1798300799
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -16759,16 +16882,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -16827,6 +16940,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -16844,6 +16962,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -16897,16 +17025,6 @@
       "storeTimeZone": "Australia/Brisbane"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
       {
         "dayOfWeek": "Saturday",
         "timePeriods": [
@@ -16966,6 +17084,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -16989,6 +17112,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -17042,16 +17175,6 @@
       "storeTimeZone": "Australia/Brisbane"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
       {
         "dayOfWeek": "Saturday",
         "timePeriods": [
@@ -17111,6 +17234,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -17134,6 +17262,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -17328,16 +17466,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -17396,6 +17524,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -17419,6 +17552,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -17618,16 +17761,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -17686,6 +17819,16 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -17709,6 +17852,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T13:30:00.000Z",
+        "finishDateTime": "2026-12-26T13:29:59.000Z",
+        "startDateTimeTs": 1798205400,
+        "finishDateTimeTs": 1798291799
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -17762,16 +17915,6 @@
       "storeTimeZone": "Australia/Brisbane"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
       {
         "dayOfWeek": "Saturday",
         "timePeriods": [
@@ -17831,6 +17974,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -17854,6 +18002,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -17907,16 +18065,6 @@
       "storeTimeZone": "Australia/Brisbane"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
       {
         "dayOfWeek": "Saturday",
         "timePeriods": [
@@ -17976,6 +18124,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -17999,6 +18152,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -18052,16 +18215,6 @@
       "storeTimeZone": "Australia/Brisbane"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
       {
         "dayOfWeek": "Saturday",
         "timePeriods": [
@@ -18121,6 +18274,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -18144,6 +18302,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -18197,16 +18365,6 @@
       "storeTimeZone": "Australia/Brisbane"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
       {
         "dayOfWeek": "Saturday",
         "timePeriods": [
@@ -18266,6 +18424,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -18289,6 +18452,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -18343,16 +18516,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -18411,6 +18574,16 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:55"
+          }
+        ],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -18439,6 +18612,16 @@
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
         "surchargeAmount": null,
         "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T13:30:00.000Z",
+        "finishDateTime": "2026-12-26T13:29:59.000Z",
+        "startDateTimeTs": 1798205400,
+        "finishDateTimeTs": 1798291799
+      },
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
         "startDateTime": "2026-12-24T13:30:00.000Z",
         "finishDateTime": "2026-12-25T13:29:59.000Z",
         "startDateTimeTs": 1798119000,
@@ -18456,148 +18639,6 @@
       }
     ],
     "orderingId": "173",
-    "deliveryPartners": {
-      "availablePartners": [
-        {
-          "name": "Pickup",
-          "link": null
-        }
-      ],
-      "unavailableMessage": "None are available at this restaurant."
-    }
-  },
-  {
-    "name": "Virginia",
-    "address1": "2125 Sandgate Rd",
-    "address2": null,
-    "city": "Boondall",
-    "postCode": "4034",
-    "state": "QLD",
-    "longitude": 153.0619946,
-    "latitude": -27.3632149,
-    "phone": "(07) 21043887 ",
-    "formattedStoreName": null,
-    "disableStoreOrder": false,
-    "orderLink": "https://www.guzmanygomez.com.au/locations/virginia-dt/",
-    "orderingName": null,
-    "email": "virginia@gyg.com.au",
-    "googlePlaceId": "ChIJp2W8LxPjk2sRNFXFAU71EH0",
-    "id": 1004,
-    "timeZoneInfo": {
-      "storeTimeZone": "Australia/Brisbane"
-    },
-    "tradingHours": [
-      {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
-        "dayOfWeek": "Saturday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-19"
-      },
-      {
-        "dayOfWeek": "Sunday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-20"
-      },
-      {
-        "dayOfWeek": "Monday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-21"
-      },
-      {
-        "dayOfWeek": "Tuesday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-22"
-      },
-      {
-        "dayOfWeek": "Wednesday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-23"
-      },
-      {
-        "dayOfWeek": "Thursday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "21:59"
-          }
-        ],
-        "date": "2026-12-24"
-      }
-    ],
-    "tags": [
-      {
-        "tag": "Liquor"
-      },
-      {
-        "tag": "Coffee"
-      },
-      {
-        "tag": "Breakfast"
-      },
-      {
-        "tag": "Wheelchair accessible"
-      },
-      {
-        "tag": "Pickup"
-      }
-    ],
-    "surcharges": [
-      {
-        "surchargeName": "15% Public Holiday Surcharge",
-        "surchargeDescription": "15% Public Holiday Surcharge Applies",
-        "surchargeAmount": null,
-        "surchargePercentage": 15,
-        "startDateTime": "2026-12-24T14:00:00.000Z",
-        "finishDateTime": "2026-12-25T13:59:59.000Z",
-        "startDateTimeTs": 1798120800,
-        "finishDateTimeTs": 1798207199
-      },
-      {
-        "surchargeName": "15% Public Holiday Surcharge",
-        "surchargeDescription": "15% Public Holiday Surcharge Applies",
-        "surchargeAmount": null,
-        "surchargePercentage": 15,
-        "startDateTime": "2026-12-24T08:00:00.000Z",
-        "finishDateTime": "2026-12-24T13:59:59.000Z",
-        "startDateTimeTs": 1798099200,
-        "finishDateTimeTs": 1798120799
-      }
-    ],
-    "orderingId": "174",
     "deliveryPartners": {
       "availablePartners": [
         {
@@ -18936,16 +18977,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -19004,6 +19035,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -19027,6 +19063,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -19081,16 +19127,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -19149,6 +19185,16 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:00"
+          }
+        ],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -19172,6 +19218,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T13:30:00.000Z",
+        "finishDateTime": "2026-12-26T13:29:59.000Z",
+        "startDateTimeTs": 1798205400,
+        "finishDateTimeTs": 1798291799
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -19420,19 +19476,14 @@
         "timePeriods": [
           {
             "openTime": "00:00",
-            "endTime": "23:59"
+            "endTime": "23:00"
           }
         ],
         "date": "2026-12-24"
       },
       {
         "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
+        "timePeriods": [],
         "date": "2026-12-25"
       }
     ],
@@ -19648,16 +19699,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -19716,6 +19757,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -19739,6 +19785,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -19938,16 +19994,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -20006,6 +20052,16 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -20029,6 +20085,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T16:00:00.000Z",
+        "finishDateTime": "2026-12-26T15:59:59.000Z",
+        "startDateTimeTs": 1798214400,
+        "finishDateTimeTs": 1798300799
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -20218,16 +20284,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -20286,6 +20342,16 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:00"
+          }
+        ],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -20309,6 +20375,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -20503,16 +20579,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -20571,6 +20637,16 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -20594,6 +20670,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -20793,16 +20879,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "05:00",
-            "endTime": "23:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -20861,6 +20937,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -20884,6 +20965,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -20937,16 +21028,6 @@
       "storeTimeZone": "Australia/Perth"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
       {
         "dayOfWeek": "Saturday",
         "timePeriods": [
@@ -21006,6 +21087,16 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -21032,6 +21123,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T16:00:00.000Z",
+        "finishDateTime": "2026-12-26T15:59:59.000Z",
+        "startDateTimeTs": 1798214400,
+        "finishDateTimeTs": 1798300799
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -21358,16 +21459,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -21426,6 +21517,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -21449,6 +21545,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T16:00:00.000Z",
+        "finishDateTime": "2026-12-26T15:59:59.000Z",
+        "startDateTimeTs": 1798214400,
+        "finishDateTimeTs": 1798300799
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -21633,16 +21739,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -21701,6 +21797,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -21724,6 +21825,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:30:00.000Z",
+        "finishDateTime": "2026-12-26T14:29:59.000Z",
+        "startDateTimeTs": 1798209000,
+        "finishDateTimeTs": 1798295399
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -21778,16 +21889,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -21846,6 +21947,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -21869,6 +21975,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -21923,16 +22039,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -21991,6 +22097,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -22014,6 +22125,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -22068,16 +22189,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "05:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -22136,6 +22247,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -22159,6 +22275,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -22374,16 +22500,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -22442,6 +22558,16 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -22462,6 +22588,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -22661,16 +22797,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -22729,6 +22855,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -22752,6 +22883,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -22805,16 +22946,6 @@
       "storeTimeZone": "Australia/Brisbane"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
       {
         "dayOfWeek": "Saturday",
         "timePeriods": [
@@ -22874,6 +23005,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -22897,6 +23033,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -23645,16 +23791,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -23713,6 +23849,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -23736,6 +23877,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -23789,16 +23940,6 @@
       "storeTimeZone": "Australia/Brisbane"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
       {
         "dayOfWeek": "Saturday",
         "timePeriods": [
@@ -23858,6 +23999,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -23881,6 +24027,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -24217,16 +24373,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "05:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -24285,6 +24431,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -24308,6 +24459,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -24647,16 +24808,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -24715,6 +24866,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -24738,6 +24894,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -24792,16 +24958,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -24860,6 +25016,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -24883,6 +25044,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T16:00:00.000Z",
+        "finishDateTime": "2026-12-26T15:59:59.000Z",
+        "startDateTimeTs": 1798214400,
+        "finishDateTimeTs": 1798300799
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -24927,16 +25098,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -24995,6 +25156,16 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -25018,6 +25189,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -25072,16 +25253,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -25140,6 +25311,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -25163,6 +25339,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -25216,16 +25402,6 @@
       "storeTimeZone": "Australia/Adelaide"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
       {
         "dayOfWeek": "Saturday",
         "timePeriods": [
@@ -25293,6 +25469,16 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -25316,6 +25502,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T13:30:00.000Z",
+        "finishDateTime": "2026-12-26T13:29:59.000Z",
+        "startDateTimeTs": 1798205400,
+        "finishDateTimeTs": 1798291799
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -25531,16 +25727,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -25599,6 +25785,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -25622,6 +25813,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -26507,16 +26708,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -26575,6 +26766,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -26598,6 +26794,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -26652,16 +26858,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "05:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -26720,6 +26916,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -26743,6 +26944,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -26851,19 +27062,14 @@
         "timePeriods": [
           {
             "openTime": "06:00",
-            "endTime": "23:00"
+            "endTime": "22:00"
           }
         ],
         "date": "2026-12-24"
       },
       {
         "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:00"
-          }
-        ],
+        "timePeriods": [],
         "date": "2026-12-25"
       }
     ],
@@ -27243,16 +27449,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -27311,6 +27507,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -27334,6 +27535,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -27387,16 +27598,6 @@
       "storeTimeZone": "Australia/Brisbane"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
       {
         "dayOfWeek": "Saturday",
         "timePeriods": [
@@ -27456,6 +27657,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -27479,6 +27685,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -27678,16 +27894,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -27746,6 +27952,16 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "07:00",
+            "endTime": "21:55"
+          }
+        ],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -27766,6 +27982,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -27874,19 +28100,14 @@
         "timePeriods": [
           {
             "openTime": "06:00",
-            "endTime": "23:59"
+            "endTime": "22:00"
           }
         ],
         "date": "2026-12-24"
       },
       {
         "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:59"
-          }
-        ],
+        "timePeriods": [],
         "date": "2026-12-25"
       }
     ],
@@ -27965,16 +28186,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "05:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -28033,6 +28244,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -28056,6 +28272,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -28662,16 +28888,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -28730,6 +28946,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -28747,6 +28968,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -29077,16 +29308,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -29145,6 +29366,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -29165,6 +29391,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -29218,16 +29454,6 @@
       "storeTimeZone": "Australia/Brisbane"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
       {
         "dayOfWeek": "Saturday",
         "timePeriods": [
@@ -29287,6 +29513,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -29307,6 +29538,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -29643,16 +29884,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -29711,6 +29942,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -29734,6 +29970,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -29879,7 +30125,7 @@
             "endTime": "01:00"
           },
           {
-            "openTime": "06:00",
+            "openTime": "17:00",
             "endTime": "23:59"
           }
         ],
@@ -29961,16 +30207,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -30037,6 +30273,16 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "08:00",
+            "endTime": "22:59"
+          }
+        ],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -30060,6 +30306,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T16:00:00.000Z",
+        "finishDateTime": "2026-12-26T15:59:59.000Z",
+        "startDateTimeTs": 1798214400,
+        "finishDateTimeTs": 1798300799
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -30945,16 +31201,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "21:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -31013,6 +31259,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -31036,6 +31287,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -31426,19 +31687,14 @@
         "timePeriods": [
           {
             "openTime": "06:00",
-            "endTime": "22:59"
+            "endTime": "22:00"
           }
         ],
         "date": "2026-12-24"
       },
       {
         "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:59"
-          }
-        ],
+        "timePeriods": [],
         "date": "2026-12-25"
       }
     ],
@@ -31513,20 +31769,6 @@
       "storeTimeZone": "Australia/Perth"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "01:00"
-          },
-          {
-            "openTime": "06:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
       {
         "dayOfWeek": "Saturday",
         "timePeriods": [
@@ -31610,6 +31852,20 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "00:00",
+            "endTime": "01:00"
+          },
+          {
+            "openTime": "06:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -31627,6 +31883,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T16:00:00.000Z",
+        "finishDateTime": "2026-12-26T15:59:59.000Z",
+        "startDateTimeTs": 1798214400,
+        "finishDateTimeTs": 1798300799
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -31725,19 +31991,14 @@
         "timePeriods": [
           {
             "openTime": "06:00",
-            "endTime": "23:59"
+            "endTime": "22:00"
           }
         ],
         "date": "2026-12-24"
       },
       {
         "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:59"
-          }
-        ],
+        "timePeriods": [],
         "date": "2026-12-25"
       }
     ],
@@ -31816,16 +32077,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -31884,6 +32135,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -31907,6 +32163,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -31961,16 +32227,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -32029,6 +32285,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -32049,6 +32310,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -32103,16 +32374,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -32171,6 +32432,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -32194,6 +32460,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -32390,16 +32666,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -32458,6 +32724,16 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:59"
+          }
+        ],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -32481,6 +32757,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T13:30:00.000Z",
+        "finishDateTime": "2026-12-26T13:29:59.000Z",
+        "startDateTimeTs": 1798205400,
+        "finishDateTimeTs": 1798291799
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -32680,16 +32966,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -32748,6 +33024,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -32768,6 +33049,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -33260,16 +33551,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -33328,6 +33609,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -33351,6 +33637,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -33545,16 +33841,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "22:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -33613,6 +33899,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -33636,6 +33927,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T16:00:00.000Z",
+        "finishDateTime": "2026-12-26T15:59:59.000Z",
+        "startDateTimeTs": 1798214400,
+        "finishDateTimeTs": 1798300799
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -33680,16 +33981,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "09:00",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -33728,6 +34019,11 @@
         "dayOfWeek": "Thursday",
         "timePeriods": [],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -33745,6 +34041,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T16:00:00.000Z",
+        "finishDateTime": "2026-12-26T15:59:59.000Z",
+        "startDateTimeTs": 1798214400,
+        "finishDateTimeTs": 1798300799
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -34063,16 +34369,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "05:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -34131,6 +34427,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -34154,6 +34455,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -34207,16 +34518,6 @@
       "storeTimeZone": "Australia/Brisbane"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-18"
-      },
       {
         "dayOfWeek": "Saturday",
         "timePeriods": [
@@ -34276,6 +34577,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -34299,6 +34605,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -34493,16 +34809,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -34569,6 +34875,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -34592,6 +34903,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T16:00:00.000Z",
+        "finishDateTime": "2026-12-26T15:59:59.000Z",
+        "startDateTimeTs": 1798214400,
+        "finishDateTimeTs": 1798300799
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -34635,16 +34956,6 @@
       "storeTimeZone": "Australia/Brisbane"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "05:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
       {
         "dayOfWeek": "Saturday",
         "timePeriods": [
@@ -34704,6 +35015,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -34727,6 +35043,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -34921,16 +35247,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -34989,6 +35305,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -35009,6 +35330,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -35200,16 +35531,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -35268,6 +35589,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -35288,6 +35614,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -35473,16 +35809,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -35541,6 +35867,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -35561,6 +35892,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -35614,16 +35955,6 @@
       "storeTimeZone": "Australia/Brisbane"
     },
     "tradingHours": [
-      {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:00"
-          }
-        ],
-        "date": "2026-12-18"
-      },
       {
         "dayOfWeek": "Saturday",
         "timePeriods": [
@@ -35683,6 +36014,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -35706,6 +36042,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -35905,16 +36251,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -35973,6 +36309,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -35993,6 +36334,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T16:00:00.000Z",
+        "finishDateTime": "2026-12-26T15:59:59.000Z",
+        "startDateTimeTs": 1798214400,
+        "finishDateTimeTs": 1798300799
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -36207,16 +36558,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -36275,6 +36616,16 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "22:00"
+          }
+        ],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -36292,6 +36643,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -36516,16 +36877,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "09:00",
-            "endTime": "22:00"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -36584,6 +36935,16 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "09:00",
+            "endTime": "22:00"
+          }
+        ],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -36601,6 +36962,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T16:00:00.000Z",
+        "finishDateTime": "2026-12-26T15:59:59.000Z",
+        "startDateTimeTs": 1798214400,
+        "finishDateTimeTs": 1798300799
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -36784,16 +37155,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "07:00",
-            "endTime": "22:55"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -36852,6 +37213,11 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -36869,6 +37235,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -37622,16 +37998,6 @@
     },
     "tradingHours": [
       {
-        "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "06:00",
-            "endTime": "23:59"
-          }
-        ],
-        "date": "2026-12-18"
-      },
-      {
         "dayOfWeek": "Saturday",
         "timePeriods": [
           {
@@ -37690,6 +38056,16 @@
           }
         ],
         "date": "2026-12-24"
+      },
+      {
+        "dayOfWeek": "Friday",
+        "timePeriods": [
+          {
+            "openTime": "06:00",
+            "endTime": "23:59"
+          }
+        ],
+        "date": "2026-12-25"
       }
     ],
     "tags": [
@@ -37710,6 +38086,16 @@
       }
     ],
     "surcharges": [
+      {
+        "surchargeName": "15% Public Holiday Surcharge",
+        "surchargeDescription": "15% Public Holiday Surcharge Applies",
+        "surchargeAmount": null,
+        "surchargePercentage": 15,
+        "startDateTime": "2026-12-25T14:00:00.000Z",
+        "finishDateTime": "2026-12-26T13:59:59.000Z",
+        "startDateTimeTs": 1798207200,
+        "finishDateTimeTs": 1798293599
+      },
       {
         "surchargeName": "15% Public Holiday Surcharge",
         "surchargeDescription": "15% Public Holiday Surcharge Applies",
@@ -37918,8 +38304,12 @@
         "dayOfWeek": "Sunday",
         "timePeriods": [
           {
+            "openTime": "00:00",
+            "endTime": "02:00"
+          },
+          {
             "openTime": "07:00",
-            "endTime": "22:00"
+            "endTime": "23:59"
           }
         ],
         "date": "2026-12-20"
@@ -37959,23 +38349,14 @@
         "timePeriods": [
           {
             "openTime": "07:00",
-            "endTime": "23:59"
+            "endTime": "22:00"
           }
         ],
         "date": "2026-12-24"
       },
       {
         "dayOfWeek": "Friday",
-        "timePeriods": [
-          {
-            "openTime": "00:00",
-            "endTime": "02:00"
-          },
-          {
-            "openTime": "07:00",
-            "endTime": "23:59"
-          }
-        ],
+        "timePeriods": [],
         "date": "2026-12-25"
       }
     ],
@@ -38025,20 +38406,20 @@
   },
   {
     "name": "M1 Northbound",
-    "address1": "266 Newport Road",
+    "address1": "M1",
     "address2": null,
     "city": "Cooranbong",
     "postCode": "2265",
     "state": "NSW",
-    "longitude": 151.4762078,
-    "latitude": -33.068429,
+    "longitude": 150.7180569,
+    "latitude": -33.0685051,
     "phone": "+61 240758605",
     "formattedStoreName": null,
     "disableStoreOrder": false,
     "orderLink": "https://www.guzmanygomez.com.au/locations/m1-northbound/",
     "orderingName": null,
     "email": "M1northbound@gyg.com.au",
-    "googlePlaceId": "ChIJc__P8twoc2sRZr63JoPlHjg",
+    "googlePlaceId": "EiJNMSwgQ29vcmFuYm9uZyBOU1cgMjI2NSwgQXVzdHJhbGlhIi4qLAoUChIJ4cel4S6uEmsRkb_XRMYNdU4SFAoSCQtJPmRWLnNrETCDuj9rfQEc",
     "id": 2065,
     "timeZoneInfo": {
       "storeTimeZone": "Australia/Sydney"
